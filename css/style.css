@@ -1,0 +1,959 @@
+/* ==========================================================================
+   VARIÁVEIS DE TEMA (ESTÉTICA CLÁSSICA STEAM / VALVE)
+   ========================================================================== */
+:root {
+  --cor-fundo-oliva: #4c5844;
+  --cor-painel-escuro: #3e4637;
+  --cor-painel-mais-escuro: #2b3226;
+  --cor-barra-preta: #000000;
+  --cor-painel-claro: #f4f5f2;
+  --cor-painel-oliva-claro: #627058;
+  --cor-borda-clara: #899680;
+  --cor-borda-escura: #242a1f;
+  --cor-texto-claro: #e6ece2;
+  --cor-texto-suave: #b9c4b1;
+  --cor-texto-escuro: #22261f;
+  --cor-dourado-destaque: #c4b550;
+  --cor-verde-preco: #3b6e22;
+  --cor-btn-primario: #5a6a4f;
+  --cor-btn-primario-hover: #6c7f5f;
+  --cor-perigo: #9e3333;
+  --fonte-principal: "Tahoma", "Verdana", "Segoe UI", sans-serif;
+  --fonte-mono: "Consolas", "Courier New", monospace;
+}
+
+/* ==========================================================================
+   RESET E BASE GLOBAL
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cor-fundo-oliva);
+  color: var(--cor-texto-claro);
+  font-family: var(--fonte-principal);
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container-largura {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.flex-entre {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-entre-centro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+/* ==========================================================================
+   CAIXAS DE ESPAÇO RESERVADO PARA IMAGENS (SEM URLs EXTERNAS)
+   ========================================================================== */
+.espaco-imagem {
+  border: 2px dashed #7f8c76;
+  background-color: #d8ddd4;
+  color: #2c3327;
+  font-family: var(--fonte-mono);
+  font-size: 11px;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  user-select: none;
+}
+
+.espaco-logo-valve {
+  width: 90px;
+  height: 26px;
+  font-size: 9px;
+  padding: 2px;
+  background-color: #252525;
+  color: #cfcfcf;
+  border-color: #666666;
+}
+
+.espaco-logo-steam {
+  width: 180px;
+  height: 48px;
+  background-color: #32392c;
+  color: #d6dfd0;
+  border-color: #899680;
+}
+
+.espaco-banner-hero {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 4 / 3;
+  min-height: 240px;
+}
+
+.espaco-personagem-oferta {
+  width: 130px;
+  min-width: 130px;
+  height: 200px;
+}
+
+.espaco-caixa-lateral {
+  width: 100%;
+  height: 190px;
+  margin: 12px 0;
+  background-color: #31382b;
+  color: #cfd8c8;
+}
+
+.espaco-icone-recurso {
+  width: 68px;
+  height: 54px;
+  font-size: 9px;
+  background-color: #495441;
+  color: #e2e8dd;
+}
+
+.espaco-capa-catalogo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 260px;
+}
+
+.espaco-capa-detalhe {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 3 / 4;
+  min-height: 360px;
+  margin: 0 auto;
+}
+
+.espaco-screenshot {
+  width: 100%;
+  height: 82px;
+  font-size: 9px;
+}
+
+.espaco-thumb-carrinho {
+  width: 76px;
+  min-width: 76px;
+  height: 96px;
+  font-size: 9px;
+}
+
+.espaco-selo-pagamento {
+  width: 54px;
+  height: 30px;
+  font-size: 8px;
+  background-color: #2e3429;
+  color: #cbd4c4;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO MULTI-PÁGINA
+   ========================================================================== */
+.cabecalho-principal {
+  border-bottom: 2px solid var(--cor-borda-escura);
+}
+
+.barra-superior-valve {
+  background-color: var(--cor-barra-preta);
+  padding: 6px 0;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.links-utilitarios {
+  display: flex;
+  gap: 18px;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  color: #b7b7b7;
+}
+
+.links-utilitarios a:hover {
+  color: #ffffff;
+}
+
+.barra-navegacao-steam {
+  background-color: var(--cor-painel-escuro);
+  padding: 14px 0;
+}
+
+.bloco-marca {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.slogan-steam {
+  font-size: 12px;
+  color: var(--cor-texto-suave);
+  max-width: 240px;
+}
+
+.menu-principal ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.menu-principal a {
+  display: inline-block;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--cor-texto-claro);
+  background-color: var(--cor-painel-mais-escuro);
+  border-top: 1px solid var(--cor-borda-clara);
+  border-left: 1px solid var(--cor-borda-clara);
+  border-right: 1px solid var(--cor-borda-escura);
+  border-bottom: 1px solid var(--cor-borda-escura);
+  transition: background-color 0.15s ease;
+}
+
+.menu-principal a:hover {
+  background-color: var(--cor-btn-primario);
+  color: #ffffff;
+}
+
+.menu-principal a.ativo {
+  background-color: var(--cor-dourado-destaque);
+  color: #1a1f16;
+  border-color: #e6da8a #5c5420 #5c5420 #e6da8a;
+}
+
+/* ==========================================================================
+   BOTÕES ESTILO CLÁSSICO VGUI
+   ========================================================================== */
+.btn-steam-primario,
+.btn-steam-secundario {
+  display: inline-block;
+  padding: 8px 14px;
+  font-family: var(--fonte-principal);
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  border-top: 1px solid var(--cor-borda-clara);
+  border-left: 1px solid var(--cor-borda-clara);
+  border-right: 1px solid var(--cor-borda-escura);
+  border-bottom: 1px solid var(--cor-borda-escura);
+}
+
+.btn-steam-primario {
+  background-color: var(--cor-btn-primario);
+  color: #ffffff;
+}
+
+.btn-steam-primario:hover {
+  background-color: var(--cor-btn-primario-hover);
+}
+
+.btn-steam-secundario {
+  background-color: var(--cor-painel-mais-escuro);
+  color: var(--cor-texto-claro);
+}
+
+.btn-steam-secundario:hover {
+  background-color: #3a4433;
+}
+
+.btn-bloco {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ==========================================================================
+   PAINÉIS E ESTRUTURA GERAL DAS PÁGINAS
+   ========================================================================== */
+.conteudo-pagina {
+  flex: 1;
+  padding-top: 20px;
+  padding-bottom: 32px;
+}
+
+.painel-escuro {
+  background-color: var(--cor-painel-escuro);
+  border: 1px solid var(--cor-borda-escura);
+  border-top-color: var(--cor-borda-clara);
+  border-left-color: var(--cor-borda-clara);
+  padding: 16px;
+}
+
+.painel-claro {
+  background-color: var(--cor-painel-claro);
+  color: var(--cor-texto-escuro);
+  border: 1px solid var(--cor-borda-escura);
+  padding: 18px;
+}
+
+.painel-oliva-claro {
+  background-color: var(--cor-painel-oliva-claro);
+  color: #ffffff;
+  border: 1px solid var(--cor-borda-escura);
+  padding: 18px;
+}
+
+.titulo-painel-dourado {
+  color: var(--cor-dourado-destaque);
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.etiqueta-secao {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #54614b;
+  border-bottom: 1px solid #c3c9be;
+  padding-bottom: 3px;
+  margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   LAYOUT DA PÁGINA INICIAL (index.html)
+   ========================================================================== */
+.grade-principal-home {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.coluna-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.texto-apoio-lateral {
+  font-size: 12px;
+  color: var(--cor-texto-suave);
+  margin-bottom: 10px;
+}
+
+.lista-links-laterais li {
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.lista-links-laterais a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.lista-links-laterais a:hover {
+  color: var(--cor-dourado-destaque);
+}
+
+.coluna-central {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.corpo-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.coluna-info-hero h1 {
+  font-size: 24px;
+  color: #1b2017;
+  margin-bottom: 4px;
+}
+
+.subtitulo-hero {
+  font-size: 13px;
+  color: #4c5446;
+  margin-bottom: 14px;
+}
+
+.lista-pacotes-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.lista-pacotes-hero li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e4e7e0;
+  border: 1px solid #c2c8bc;
+  padding: 8px 10px;
+}
+
+.info-pacote {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.info-pacote strong {
+  font-size: 14px;
+  color: #1f241b;
+}
+
+.info-pacote span {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--cor-verde-preco);
+}
+
+.link-detalhes-destaque {
+  font-size: 12px;
+  font-weight: bold;
+  color: #36472c;
+  text-decoration: underline;
+}
+
+.grade-ofertas-dupla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.corpo-oferta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.texto-oferta h2 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.preco-destaque {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--cor-verde-preco);
+  margin-bottom: 8px;
+}
+
+.resumo-oferta {
+  font-size: 12px;
+  color: #444b3f;
+  margin-bottom: 12px;
+}
+
+.botoes-oferta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grade-inferior-home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.painel-oliva-claro h2 {
+  color: var(--cor-dourado-destaque);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.painel-oliva-claro p {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.grade-icones-recursos {
+  display: flex;
+  gap: 10px;
+}
+
+.titulo-secao-borda {
+  font-size: 16px;
+  border-bottom: 2px solid #c4cabf;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.lista-noticias li {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #c4cabf;
+}
+
+.lista-noticias li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.data-noticia {
+  font-size: 11px;
+  color: #636b5d;
+  margin-left: 4px;
+}
+
+.lista-noticias p {
+  font-size: 12px;
+  margin-top: 4px;
+  color: #363c32;
+}
+
+/* ==========================================================================
+   CATÁLOGO DE JOGOS (jogos.html)
+   ========================================================================== */
+.cabecalho-catalogo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.barra-filtros-catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.grupo-campo label {
+  font-size: 11px;
+  color: var(--cor-texto-suave);
+}
+
+.grupo-campo input,
+.grupo-campo select {
+  padding: 7px 10px;
+  font-family: var(--fonte-principal);
+  font-size: 13px;
+  background-color: #f4f5f2;
+  color: #1f241b;
+  border: 1px solid var(--cor-borda-escura);
+}
+
+.grade-catalogo-jogos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card-jogo-catalogo {
+  background-color: var(--cor-painel-claro);
+  color: var(--cor-texto-escuro);
+  border: 1px solid var(--cor-borda-escura);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-jogo-catalogo h2 {
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+.meta-card-jogo {
+  font-size: 11px;
+  color: #5e6658;
+  margin-bottom: 8px;
+}
+
+.descricao-curta-jogo {
+  font-size: 12px;
+  color: #383e34;
+}
+
+.rodape-card-jogo {
+  border-top: 1px solid #d0d5cb;
+  padding-top: 12px;
+  margin-top: auto;
+}
+
+.preco-card-catalogo {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--cor-verde-preco);
+  margin-bottom: 8px;
+}
+
+.acoes-card-catalogo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.aviso-sem-resultados {
+  grid-column: 1 / -1;
+  background-color: var(--cor-painel-escuro);
+  padding: 24px;
+  text-align: center;
+  border: 1px solid var(--cor-borda-escura);
+}
+
+/* ==========================================================================
+   PÁGINA MODELO DO JOGO (jogo.html)
+   ========================================================================== */
+.trilha-navegacao {
+  font-size: 12px;
+  color: var(--cor-texto-suave);
+  margin-bottom: 14px;
+}
+
+.trilha-navegacao a {
+  text-decoration: underline;
+}
+
+.trilha-navegacao a:hover {
+  color: #ffffff;
+}
+
+.ficha-detalhe-jogo {
+  margin-bottom: 20px;
+}
+
+.grade-ficha-jogo {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+}
+
+.galeria-miniaturas-jogo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.coluna-dados-jogo h1 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.meta-desenvolvedora {
+  font-size: 12px;
+  color: #596153;
+  margin-bottom: 16px;
+}
+
+.box-compra-jogo {
+  background-color: #e4e7e0;
+  border: 1px solid #bfc6b9;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.label-preco {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #525a4c;
+}
+
+.preco-grande {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--cor-verde-preco);
+}
+
+.grupo-botoes-compra {
+  display: flex;
+  gap: 8px;
+}
+
+.bloco-descricao-jogo,
+.bloco-recursos-jogo {
+  margin-bottom: 16px;
+}
+
+.bloco-descricao-jogo h2,
+.bloco-recursos-jogo h2 {
+  font-size: 15px;
+  border-bottom: 1px solid #cbd1c6;
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+.lista-recursos-padrao {
+  list-style: square;
+  padding-left: 20px;
+  font-size: 13px;
+}
+
+.lista-recursos-padrao li {
+  margin-bottom: 4px;
+}
+
+.grade-inferior-detalhe {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.lista-requisitos li {
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: var(--cor-texto-claro);
+}
+
+/* ==========================================================================
+   CARRINHO DE COMPRAS (carrinho.html)
+   ========================================================================== */
+.grade-carrinho {
+  display: grid;
+  grid-template-columns: 1fr 310px;
+  gap: 20px;
+  align-items: start;
+}
+
+.item-carrinho-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #ccd2c7;
+}
+
+.item-carrinho-linha:last-child {
+  border-bottom: none;
+}
+
+.item-carrinho-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.item-carrinho-info h3 {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.item-carrinho-categoria {
+  font-size: 11px;
+  color: #5b6355;
+}
+
+.controles-quantidade {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-qtd {
+  width: 28px;
+  height: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--cor-painel-escuro);
+  color: #ffffff;
+  border: 1px solid var(--cor-borda-escura);
+}
+
+.btn-qtd:hover {
+  background-color: var(--cor-btn-primario);
+}
+
+.btn-remover-item {
+  background-color: var(--cor-perigo);
+  color: #ffffff;
+  border: 1px solid #591818;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-remover-item:hover {
+  background-color: #b83d3d;
+}
+
+.carrinho-vazio-aviso {
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.carrinho-vazio-aviso h2 {
+  margin-bottom: 8px;
+}
+
+.carrinho-vazio-aviso p {
+  margin-bottom: 16px;
+  color: #4f5749;
+}
+
+.linha-resumo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.divisor-resumo {
+  border: none;
+  border-top: 1px solid var(--cor-borda-clara);
+  margin: 12px 0;
+}
+
+.linha-total {
+  font-size: 16px;
+  color: var(--cor-dourado-destaque);
+}
+
+.mensagem-checkout {
+  margin-top: 14px;
+  padding: 12px;
+  background-color: #26381e;
+  border: 1px solid var(--cor-dourado-destaque);
+  color: #e8f2e3;
+  font-size: 12px;
+}
+
+/* ==========================================================================
+   RODAPÉ GLOBAL E TOAST DE NOTIFICAÇÃO
+   ========================================================================== */
+.rodape-principal {
+  background-color: var(--cor-painel-escuro);
+  border-top: 2px solid var(--cor-borda-escura);
+  padding: 18px 0;
+  margin-top: auto;
+}
+
+.rodape-esquerda {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.texto-copyright {
+  font-size: 11px;
+  color: var(--cor-texto-suave);
+  max-width: 440px;
+}
+
+.rodape-direita {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.links-rodape {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+}
+
+.links-rodape a:hover {
+  color: var(--cor-dourado-destaque);
+  text-decoration: underline;
+}
+
+.selos-pagamento {
+  display: flex;
+  gap: 6px;
+}
+
+.toast-notificacao {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--cor-painel-mais-escuro);
+  color: #ffffff;
+  border: 2px solid var(--cor-dourado-destaque);
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: bold;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 999;
+}
+
+.toast-notificacao.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+@media (max-width: 900px) {
+  .grade-principal-home,
+  .grade-ficha-jogo,
+  .grade-carrinho {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-catalogo-jogos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flex-entre-centro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rodape-direita {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 620px) {
+  .corpo-hero,
+  .grade-ofertas-dupla,
+  .grade-inferior-home,
+  .grade-inferior-detalhe,
+  .grade-catalogo-jogos {
+    grid-template-columns: 1fr;
+  }
+
+  .item-carrinho-linha {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
