@@ -1,0 +1,6 @@
+hf width: 360px;
+    height: 270px;
+
+dmc 140x210px
+
+cod 140x210px

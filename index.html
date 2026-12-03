@@ -7,102 +7,52 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- CABEÇALHO GLOBAL CONSISTENTE -->
   <header class="cabecalho-principal">
   <div class="barra-superior-valve">
     <div class="container-largura flex-entre">
-
       <a href="index.html" class="logo-tekno">
         TEKNO <span>GAMES</span>
       </a>
-
       <div class="links-utilitarios">
         <a href="jogos.html">OBTER JOGOS</a>
         <a href="jogo.html">DESTAQUE</a>
         <a href="carrinho.html">MEU CARRINHO</a>
       </div>
-
     </div>
   </div>
-
-    <!-- Barra principal de navegação -->
     <div class="barra-navegacao-steam">
       <div class="container-largura flex-entre-centro">
         <div class="bloco-marca">
-          <!-- INSERIR IMAGEM AQUI -->
-          
           <p class="slogan-steam">Distribuição digital de jogos clássicos e comunidade gamer.</p>
         </div>
-
         <nav class="menu-principal" aria-label="Navegação Principal">
           <ul>
             <li><a href="index.html" class="ativo" aria-current="page">Início</a></li>
             <li><a href="jogos.html">Catálogo de Jogos</a></li>
-            <li>
-              <a href="carrinho.html" class="link-carrinho-menu">
+            <li><a href="carrinho.html" class="link-carrinho-menu">
                 Carrinho (<span id="contador-carrinho">0</span>)
-              </a>
-            </li>
+              </a></li>
           </ul>
         </nav>
       </div>
     </div>
   </header>
-
-  <!-- CONTEÚDO PRINCIPAL DA PÁGINA INICIAL -->
   <main class="container-largura conteudo-pagina">
     <div class="grade-principal-home">
-
-      <!-- BARRA LATERAL ESQUERDA (LINKS RÁPIDOS E LOJA) -->
-      <aside class="coluna-lateral">
-        <section class="painel-escuro">
-          <h2 class="titulo-painel-dourado">Jogos Oficiais</h2>
-          <p class="texto-apoio-lateral">Acesse a ficha técnica completa:</p>
-          <ul class="lista-links-laterais">
-            <li><a href="jogo.html?id=1">Half-Life 2 (Edição Bronze)</a></li>
-            <li><a href="jogo.html?id=2">Devil may Cry pack</a></li>
-            <li><a href="jogo.html?id=3">Call of Duty Modern Warfare pack</a></li>
-            <li><a href="jogo.html?id=4">Sally Face</a></li>
-          </ul>
-          <a href="jogos.html" class="btn-steam-secundario btn-bloco">Ver Todos os Jogos</a>
-        </section>
-
-
-        <section class="painel-escuro">
-          <h2 class="titulo-painel-dourado">Edição de Colecionador</h2>
-          <p class="texto-apoio-lateral">
-            Confira os pacotes físicos e digitais oficiais disponíveis na loja.
-          </p>
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-caixa-lateral">
-            [ ESPAÇO PARA IMAGEM: Livro/Box Half-Life 2 Raising the Bar - 160x200px ]
-          </div>
-          <a href="jogos.html" class="btn-steam-primario btn-bloco">Explorar Loja</a>
-        </section>
-      </aside>
-
-      <!-- ÁREA CENTRAL DE DESTAQUES E NOTÍCIAS -->
       <section class="coluna-central">
-
-        <!-- CARD DE DESTAQUE PRINCIPAL (HERO) -->
         <article class="painel-claro destaque-hero">
           <div class="cabecalho-card-claro">
             <span class="etiqueta-secao">OBTENHA OS JOGOS</span>
           </div>
-
           <div class="corpo-hero">
             <div class="coluna-imagem-hero">
-              <!-- INSERIR IMAGEM AQUI -->
               <div class="espaco-imagem espaco-banner-hero">
-                [ ESPAÇO PARA IMAGEM: Arte Destaque Half-Life 2 - 360x270px ]
+                <img src="imgs/Half-Life_2_img2.jpg" alt="Half-Life_2_img2">
               </div>
             </div>
-
             <div class="coluna-info-hero">
               <h1>Jogue Half-Life 2 Agora!</h1>
               <p class="subtitulo-hero">Escolha entre 3 pacotes oficiais para download imediato:</p>
-
               <ul class="lista-pacotes-hero">
                 <li>
                   <div class="info-pacote">
@@ -132,17 +82,13 @@
                   </button>
                 </li>
               </ul>
-
               <div class="acoes-hero-rodape">
                 <a href="jogo.html?id=1" class="link-detalhes-destaque">» Clique AQUI para ver detalhes do jogo</a>
               </div>
             </div>
           </div>
         </article>
-
-        <!-- GRADE DUPLA DE OFERTAS ESPECIAIS -->
         <div class="grade-ofertas-dupla">
-          <!-- Oferta 1 -->
           <article class="painel-claro card-oferta">
             <span class="etiqueta-secao">DOMINE O GLOBO</span>
             <div class="corpo-oferta">
@@ -159,14 +105,11 @@
                   <a href="jogo.html?id=2" class="btn-steam-secundario">Ver Página</a>
                 </div>
               </div>
-              <!-- INSERIR IMAGEM AQUI -->
               <div class="espaco-imagem espaco-personagem-oferta">
-                [ ESPAÇO PARA IMAGEM: Personagens CS Condition Zero - 140x210px ]
+                <img src="imgs/devilmaycry2.jpg" alt="devilmaycry2">
               </div>
             </div>
           </article>
-
-          <!-- Oferta 2 -->
           <article class="painel-claro card-oferta">
             <span class="etiqueta-secao">PACOTE COMPLETO</span>
             <div class="corpo-oferta">
@@ -183,44 +126,15 @@
                   <a href="jogo.html?id=3" class="btn-steam-secundario">Ver Página</a>
                 </div>
               </div>
-              <!-- INSERIR IMAGEM AQUI -->
               <div class="espaco-imagem espaco-personagem-oferta">
-                [ ESPAÇO PARA IMAGEM: Arte Call of Duty Modern Warfare pack - 140x210px ]
+                <img src="./imgs/mw3pack.jpg" alt="mw3img">
               </div>
             </div>
           </article>
         </div>
-
-        <!-- SEÇÃO INFERIOR: O QUE É A STEAM + ÚLTIMAS NOTÍCIAS -->
-        <div class="grade-inferior-home">
-          <section class="painel-oliva-claro">
-            <h2>O que é a Steam?</h2>
-            <p>
-              A Steam é a plataforma de distribuição digital que entrega jogos diretamente no seu computador com atualizações automáticas, sistema anti-trapaça integrado e lista de amigos em tempo real.
-            </p>
-          </section>
-
-          <section class="painel-claro">
-            <h2 class="titulo-secao-borda">Últimas Notícias</h2>
-            <ul class="lista-noticias">
-              <li>
-                <strong>Atualização Counter-Strike 1.6 &amp; Source</strong>
-                <span class="data-noticia">(01/12/2026)</span>
-                <p>Nova revisão de estabilidade e balanceamento de mapas já disponível automaticamente via cliente.</p>
-              </li>
-              <li>
-                <strong>Pacote de Mídia Half-Life 2</strong>
-                <span class="data-noticia">(24/11/2026)</span>
-                <p>Novos vídeos de demonstração da física do motor Source adicionados ao catálogo.</p>
-              </li>
-            </ul>
-          </section>
-        </div>
       </section>
     </div>
   </main>
-
-  <!-- RODAPÉ GLOBAL CONSISTENTE -->
   <footer class="rodape-principal">
     <div class="container-largura flex-entre-centro rodape-conteudo">
       <div class="rodape-esquerda">
@@ -238,10 +152,7 @@
       </div>
     </div>
   </footer>
-
-  <!-- NOTIFICAÇÃO VISUAL AO ADICIONAR ITEM -->
   <div id="toast-notificacao" class="toast-notificacao" role="status" aria-live="polite"></div>
-
   <script src="js/script.js"></script>
 </body>
 </html>
