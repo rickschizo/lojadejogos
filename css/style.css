@@ -957,3 +957,27 @@ ul {
     align-items: flex-start;
   }
 }
+.capa-jogo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 260px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.logo-tekno {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--cor-texto-claro);
+  font-family: "Arial Black", Tahoma, sans-serif;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+.logo-tekno span {
+  color: var(--cor-dourado-destaque);
+}

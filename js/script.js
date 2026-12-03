@@ -12,7 +12,8 @@ class Jogo {
     descricao,
     recursos,
     dimensaoCapa,
-    descricaoImagem
+    descricaoImagem,
+    imagem // Novo atributo
   }) {
     this.id = id;
     this.titulo = titulo;
@@ -24,9 +25,9 @@ class Jogo {
     this.recursos = recursos;
     this.dimensaoCapa = dimensaoCapa;
     this.descricaoImagem = descricaoImagem;
+    this.imagem = imagem; // Armazena o caminho da imagem
   }
 
-  // Formata o valor numérico para moeda brasileira (R$)
   formatarPreco() {
     return this.preco.toLocaleString("pt-BR", {
       style: "currency",
@@ -34,15 +35,18 @@ class Jogo {
     });
   }
 
-  // Gera o HTML completo do card para a página jogos.html
+  // Gera o HTML do card
   gerarCardCatalogoHTML() {
     return `
       <article class="card-jogo-catalogo">
         <div>
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-capa-catalogo">
-            [ ESPAÇO PARA IMAGEM: ${this.descricaoImagem} - ${this.dimensaoCapa} ]
-          </div>
+          <img
+            src="${this.imagem}"
+            alt="Capa de ${this.titulo}"
+            class="capa-jogo"
+            loading="lazy"
+          >
+
           <span class="etiqueta-secao">${this.categoria}</span>
           <h2>${this.titulo}</h2>
           <p class="meta-card-jogo">${this.desenvolvedor} • ${this.ano}</p>
@@ -51,10 +55,12 @@ class Jogo {
 
         <div class="rodape-card-jogo">
           <p class="preco-card-catalogo">${this.formatarPreco()}</p>
+
           <div class="acoes-card-catalogo">
             <button type="button" class="btn-steam-primario btn-adicionar-carrinho" data-id="${this.id}">
               + Carrinho
             </button>
+
             <a href="jogo.html?id=${this.id}" class="btn-steam-secundario">
               Detalhes
             </a>
@@ -76,8 +82,7 @@ const catalogoJogos = [
     preco: 49.90,
     ano: 2004,
     desenvolvedor: "Valve Corporation",
-    descricao:
-      "Assuma o papel do cientista Gordon Freeman em City 17, liderando a resistência humana contra a ocupação alienígena Combine com física avançada do motor Source.",
+    descricao: "Assuma o papel do cientista Gordon Freeman em City 17, liderando a resistência humana contra a ocupação alienígena Combine com física avançada do motor Source.",
     recursos: [
       "Campanha completa de Half-Life 2",
       "Counter-Strike: Source incluso no pacote",
@@ -85,62 +90,67 @@ const catalogoJogos = [
       "Suporte completo a mods da comunidade"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa Half-Life 2 Bronze"
+    descricaoImagem: "Capa Half-Life 2 Bronze",
+    imagem: "imgs/half-life_2_img.jpg"
   }),
+
   new Jogo({
     id: 2,
-    titulo: "Counter-Strike: Condition Zero",
-    categoria: "Tático / Multiplayer",
+    titulo: "Devil May Cry Pack",
+    categoria: "Ação / Hack and Slash",
     preco: 14.95,
-    ano: 2004,
-    desenvolvedor: "Valve / Ritual Entertainment",
-    descricao:
-      "Inclui o clássico Counter-Strike 1.6 multiplayer além de campanhas individuais com missões táticas, bots inteligentes e arsenal completo de operações especiais.",
+    ano: 2001,
+    desenvolvedor: "Capcom",
+    descricao: "Pacote contendo Devil May Cry 1, 2 e 3 oferecendo ação intensa, combates estilizados e a história do caçador de demônios Dante.",
     recursos: [
-      "Inclui Counter-Strike 1.6 multiplayer oficial",
-      "Campanha Tour of Duty single-player",
-      "12 missões exclusivas em Condition Zero Deleted Scenes",
-      "Sistema anti-trapaça VAC integrado"
+      "Inclui Devil May Cry 1, 2 e 3",
+      "Combate rápido e combos elaborados",
+      "Trilha sonora épica e cinematográfica",
+      "Desafios de chefes e modos extras desbloqueáveis"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa CS Condition Zero"
+    descricaoImagem: "Capa Devil May Cry Pack",
+    imagem: "imgs/devilmaycry2.jpg"
   }),
+
   new Jogo({
     id: 3,
-    titulo: "Valve Premiere Pack",
+    titulo: "Call of Duty Modern Warfare pack",
     categoria: "Pacote Completo",
-    preco: 19.95,
-    ano: 2003,
-    desenvolvedor: "Valve Corporation",
-    descricao:
-      "Coletânea definitiva com 6 jogos clássicos da Valve: Half-Life, Opposing Force, Blue Shift, Team Fortress Classic, Day of Defeat e Ricochet.",
+    preco: 79.90,
+    ano: 2007,
+    desenvolvedor: "Activision",
+    descricao: "Pacote completo de Call of Duty: Modern Warfare, incluindo os jogos da série clássica, campanhas single-player e multiplayer.",
     recursos: [
-      "6 jogos completos licenciados na sua conta",
-      "Acesso imediato aos servidores clássicos GoldSrc",
-      "Campanhas completas de Half-Life e suas expansões",
+      "Inclui Call of Duty Modern Warfare 1, 2 e 3",
+      "Campanhas single-player épicas",
+      "Modos multiplayer com servidores dedicados",
       "Ideal para fãs de FPS clássicos de PC"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa Valve Premiere Pack"
+    descricaoImagem: "Capa Call of Duty Modern Warfare",
+    imagem: "imgs/mw3pack.jpg"
   }),
+
   new Jogo({
     id: 4,
-    titulo: "Counter-Strike 1.6 Anthology",
-    categoria: "Tático / Multiplayer",
-    preco: 24.90,
-    ano: 2000,
-    desenvolvedor: "Valve Corporation",
-    descricao:
-      "O jogo de tiro tático em equipes que definiu o cenário competitivo mundial. Partidas rápidas entre Terroristas e Contraterroristas em mapas lendários como de_dust2.",
+    titulo: "Sally Face",
+    categoria: "Aventura / Indie",
+    preco: 29.90,
+    ano: 2016,
+    desenvolvedor: "Portable Moose",
+    descricao: "Aventure-se no mundo sombrio e misterioso de Sally Face, um jogo indie de aventura com puzzles desafiadores e horror psicológico.",
     recursos: [
-      "Mapas oficiais clássicos: Dust2, Inferno, Nuke e Train",
-      "Navegador integrado de servidores dedicados",
-      "Chat de voz em tempo real durante as partidas",
-      "Baixo consumo de hardware e alta taxa de quadros"
+      "Narrativa envolvente com múltiplos finais",
+      "Puzzles e enigmas desafiadores",
+      "Estilo artístico único e atmosfera sombria",
+      "Trilha sonora original e imersiva"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa Counter-Strike 1.6"
+    descricaoImagem: "Capa Sally Face",
+    imagem: "imagens/sally-face.jpg"
   }),
+
   new Jogo({
     id: 5,
     titulo: "Half-Life 2 (Edição Silver)",
@@ -148,8 +158,7 @@ const catalogoJogos = [
     preco: 59.90,
     ano: 2004,
     desenvolvedor: "Valve Corporation",
-    descricao:
-      "Edição expandida contendo Half-Life 2, Counter-Strike: Source, Day of Defeat: Source e o catálogo completo de jogos clássicos da Valve.",
+    descricao: "Edição expandida contendo Half-Life 2, Counter-Strike: Source, Day of Defeat: Source e jogos clássicos da Valve.",
     recursos: [
       "Todos os itens da Edição Bronze",
       "Day of Defeat: Source incluso",
@@ -157,8 +166,10 @@ const catalogoJogos = [
       "Download imediato e ilimitado"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa Half-Life 2 Silver"
+    descricaoImagem: "Capa Half-Life 2 Silver",
+    imagem: "imagens/half-life-2-silver.jpg"
   }),
+
   new Jogo({
     id: 6,
     titulo: "Half-Life 2 (Edição Gold)",
@@ -166,8 +177,7 @@ const catalogoJogos = [
     preco: 84.90,
     ano: 2004,
     desenvolvedor: "Valve Corporation",
-    descricao:
-      "O pacote definitivo para colecionadores: inclui todo o conteúdo da Edição Silver mais trilha sonora oficial, artbook digital e conteúdos extras de desenvolvimento.",
+    descricao: "O pacote definitivo para colecionadores: inclui todo o conteúdo da Edição Silver mais trilha sonora, artbook digital e extras.",
     recursos: [
       "Todos os jogos das edições Bronze e Silver",
       "Trilha sonora oficial remasterizada",
@@ -175,7 +185,8 @@ const catalogoJogos = [
       "Selo exclusivo de apoiador na comunidade"
     ],
     dimensaoCapa: "300x400px",
-    descricaoImagem: "Capa Half-Life 2 Gold"
+    descricaoImagem: "Capa Half-Life 2 Gold",
+    imagem: "imagens/half-life-2-gold.jpg"
   })
 ];
 
