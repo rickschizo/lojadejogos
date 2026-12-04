@@ -148,7 +148,7 @@ const catalogoJogos = [
     ],
     dimensaoCapa: "300x400px",
     descricaoImagem: "Capa Sally Face",
-    imagem: "imagens/sally-face.jpg"
+    imagem: "imgs/sallyface.jpg"
   }),
 
   new Jogo({
@@ -167,7 +167,7 @@ const catalogoJogos = [
     ],
     dimensaoCapa: "300x400px",
     descricaoImagem: "Capa Half-Life 2 Silver",
-    imagem: "imagens/half-life-2-silver.jpg"
+    imagem: "imgs/half-life-2image.jpg"
   }),
 
   new Jogo({
@@ -186,7 +186,25 @@ const catalogoJogos = [
     ],
     dimensaoCapa: "300x400px",
     descricaoImagem: "Capa Half-Life 2 Gold",
-    imagem: "imagens/half-life-2-gold.jpg"
+    imagem: "imgs/half-life.jpg"
+  }),
+  new Jogo({
+    id: 7,
+    titulo: "Peak",
+    categoria: "Co-op",
+    preco: 29.90,
+    ano: 2023,
+    desenvolvedor: "Aggro Crab",
+    descricao: "Peak é um jogo cooperativo de escalada em montanhas, onde os jogadores devem trabalhar juntos para superar desafios e alcançar o topo.",
+    recursos: [
+      "Jogabilidade cooperativa para até 4 jogadores",
+      "Desafios de escalada em ambientes variados",
+      "Sistema de física realista para movimentos e interações",
+      "Trilha sonora imersiva e efeitos sonoros dinâmicos"
+    ],
+    dimensaoCapa: "300x400px",
+    descricaoImagem: "Peak - Capa do jogo",
+    imagem: "imgs/peak.jpg"
   })
 ];
 

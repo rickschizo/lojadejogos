@@ -3,37 +3,37 @@
 body { display: flex; flex-direction: column; min-height: 100vh; background: var(--cor-fundo-oliva); color: var(--cor-texto-claro); font: 14px/1.5 var(--fonte-principal) }
 a { color: inherit; text-decoration: none }
 ul { list-style: none }
-.container-largura { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 16px }
+.container-largura { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 16px }
 .flex-entre, .flex-entre-centro { display: flex; justify-content: space-between; align-items: center }
 .flex-entre-centro { gap: 16px }
 .cabecalho-principal { border-bottom: 2px solid var(--cor-borda-escura) }
-.barra-superior-valve { padding: 6px 0; background: var(--cor-barra-preta); border-bottom: 1px solid #2b2b2b }
+.barra-superior-tekno { padding: 6px 0; background: var(--cor-barra-preta); border-bottom: 1px solid #2b2b2b }
 .logo-tekno { display: inline-flex; align-items: center; gap: 7px; color: var(--cor-texto-claro); font: 900 19px "Arial Black", Tahoma, sans-serif; letter-spacing: 1px; white-space: nowrap; text-transform: uppercase }
 .logo-tekno span { color: var(--cor-dourado-destaque) }
 .links-utilitarios { display: flex; gap: 18px; color: #b7b7b7; font-size: 11px; letter-spacing: .6px }
 .links-utilitarios a:hover { color: #fff }
-.barra-navegacao-steam { padding: 14px 0; background: var(--cor-painel-escuro) }
+.barra-navegacao-tekno { padding: 14px 0; background: var(--cor-painel-escuro) }
 .bloco-marca { display: flex; align-items: center; gap: 14px }
-.slogan-steam { max-width: 240px; color: var(--cor-texto-suave); font-size: 12px }
+.slogan-tekno { max-width: 240px; color: var(--cor-texto-suave); font-size: 12px }
 .menu-principal ul { display: flex; flex-wrap: wrap; gap: 6px }
-.menu-principal a, .btn-steam-primario, .btn-steam-secundario { display: inline-block; padding: 8px 14px; border-top: 1px solid var(--cor-borda-clara); border-left: 1px solid var(--cor-borda-clara); border-right: 1px solid var(--cor-borda-escura); border-bottom: 1px solid var(--cor-borda-escura); font-size: 12px; font-weight: bold; text-align: center; cursor: pointer }
+.menu-principal a, .btn-tekno-primario, .btn-tekno-secundario { display: inline-block; padding: 8px 14px; border-top: 1px solid var(--cor-borda-clara); border-left: 1px solid var(--cor-borda-clara); border-right: 1px solid var(--cor-borda-escura); border-bottom: 1px solid var(--cor-borda-escura); font-size: 12px; font-weight: bold; text-align: center; cursor: pointer }
 .menu-principal a { background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro); text-transform: uppercase; letter-spacing: .4px; transition: background-color .15s ease }
 .menu-principal a:hover { background: var(--cor-btn-primario); color: #fff }
 .menu-principal a.ativo { background: var(--cor-dourado-destaque); color: #1a1f16; border-color: #e6da8a #5c5420 #5c5420 #e6da8a }
-.btn-steam-primario { background: var(--cor-btn-primario); color: #fff }
-.btn-steam-primario:hover { background: var(--cor-btn-primario-hover) }
-.btn-steam-secundario { background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro) }
-.btn-steam-secundario:hover { background: #3a4433 }
-.conteudo-pagina { flex: 1; padding: 20px 0 32px }
+.btn-tekno-primario { background: var(--cor-btn-primario); color: #fff }
+.btn-tekno-primario:hover { background: var(--cor-btn-primario-hover) }
+.btn-tekno-secundario { background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro) }
+.btn-tekno-secundario:hover { background: #3a4433 }
+.conteudo-pagina { flex: 1; padding-top: 20px; padding-bottom: 32px }
 .grade-principal-home { display: grid; gap: 18px }
 .coluna-central { display: flex; flex-direction: column }
 .coluna-central { gap: 18px }
 .painel-claro { padding: 18px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-claro); color: var(--cor-texto-escuro) }
 .etiqueta-secao { display: inline-block; margin-bottom: 10px; padding-bottom: 3px; color: #54614b; border-bottom: 1px solid #c3c9be; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: .8px }
 .espaco-imagem { overflow: hidden }
-.espaco-banner-hero { width: 100%; max-width: 360px; min-height: 240px; aspect-ratio: 4 / 3 }
+.espaco-banner-hero { width: 100%; height: 360px }
 .espaco-banner-hero img { display: block; width: 100%; height: 100%; object-fit: cover }
-.corpo-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center }
+.corpo-hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: center }
 .coluna-info-hero h1 { margin-bottom: 4px; color: #1b2017; font-size: 24px }
 .subtitulo-hero { margin-bottom: 14px; color: #4c5446; font-size: 13px }
 .lista-pacotes-hero { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px }
@@ -48,7 +48,7 @@ ul { list-style: none }
 .preco-destaque { margin-bottom: 8px; color: var(--cor-verde-preco); font-size: 20px; font-weight: bold }
 .resumo-oferta { margin-bottom: 12px; color: #444b3f; font-size: 12px }
 .botoes-oferta { display: flex; flex-direction: column; gap: 6px }
-.espaco-personagem-oferta { width: 130px; min-width: 130px; height: 200px }
+.espaco-personagem-oferta { width: 200px; min-width: 200px; height: 230px }
 .espaco-personagem-oferta img { display: block; width: 100%; height: 100%; object-fit: cover }
 .rodape-principal { margin-top: auto; padding: 18px 0; background: var(--cor-painel-escuro); border-top: 2px solid var(--cor-borda-escura) }
 .rodape-conteudo { display: flex; justify-content: space-between; align-items: center }
@@ -62,12 +62,27 @@ ul { list-style: none }
 @media (max-width: 900px) {
 .flex-entre-centro { flex-direction: column; align-items: flex-start }
 .rodape-direita { align-items: flex-start }
+.corpo-hero, .grade-ofertas-dupla { grid-template-columns: 1fr }
 }
 @media (max-width: 620px) {
 .corpo-hero, .grade-ofertas-dupla { grid-template-columns: 1fr }
 .corpo-oferta { flex-wrap: wrap }
-.espaco-personagem-oferta { width: 100%; max-width: 200px }
+.espaco-personagem-oferta { width: 100%; height: 240px }
+.espaco-banner-hero { height: 220px }
 .rodape-conteudo { flex-direction: column; align-items: flex-start; gap: 12px }
 .links-rodape { flex-wrap: wrap }
 .links-utilitarios { flex-wrap: wrap }
+}
+.painel-escuro { padding: 18px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-escuro) }
+.cabecalho-catalogo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 18px }
+.titulo-painel-dourado { color: var(--cor-dourado-destaque); font-size: 22px }
+.texto-apoio-lateral { max-width: 440px; color: var(--cor-texto-suave); font-size: 12px }
+.barra-filtros-catalogo { display: flex; flex-wrap: wrap; gap: 12px }
+.grupo-campo { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: bold }
+.grupo-campo input, .grupo-campo select { min-width: 230px; padding: 8px 10px; background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro); border: 1px solid var(--cor-borda-clara); font: 12px var(--fonte-principal) }
+.grade-catalogo-jogos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px }
+.grade-catalogo-jogos > * { padding: 14px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-claro); color: var(--cor-texto-escuro) }
+.grade-catalogo-jogos img { display: block; width: 100%; height: 180px; object-fit: cover; margin-bottom: 10px }
+@media (max-width: 620px) {
+.barra-filtros-catalogo, .grupo-campo, .grupo-campo input, .grupo-campo select { width: 100%; min-width: 0 }
 }

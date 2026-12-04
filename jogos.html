@@ -3,36 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catálogo de Jogos — STEAM Classic</title>
+  <title>Catálogo de Jogos — TEKNO GAMES</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- CABEÇALHO GLOBAL CONSISTENTE -->
   <header class="cabecalho-principal">
-  <div class="barra-superior-valve">
+  <div class="barra-superior-tekno">
     <div class="container-largura flex-entre">
-
       <a href="index.html" class="logo-tekno">
         TEKNO <span>GAMES</span>
       </a>
-
       <div class="links-utilitarios">
         <a href="jogos.html">OBTER JOGOS</a>
         <a href="jogo.html">DESTAQUE</a>
         <a href="carrinho.html">MEU CARRINHO</a>
       </div>
-
     </div>
   </div>
-
-    <div class="barra-navegacao-steam">
+    <div class="barra-navegacao-tekno">
       <div class="container-largura flex-entre-centro">
         <div class="bloco-marca">
-          <!-- INSERIR IMAGEM AQUI -->
-          <p class="slogan-steam">Distribuição digital de jogos clássicos e comunidade gamer.</p>
+          <p class="slogan-tekno">Distribuição digital de jogos clássicos e comunidade gamer.</p>
         </div>
-
         <nav class="menu-principal" aria-label="Navegação Principal">
           <ul>
             <li><a href="index.html">Início</a></li>
@@ -47,8 +39,6 @@
       </div>
     </div>
   </header>
-
-  <!-- CONTEÚDO PRINCIPAL DO CATÁLOGO -->
   <main class="container-largura conteudo-pagina">
     <section class="painel-escuro cabecalho-catalogo">
       <div>
@@ -57,14 +47,11 @@
           Selecione um título para ver especificações detalhadas ou adicione diretamente ao seu carrinho.
         </p>
       </div>
-
-      <!-- CONTROLES DE FILTRO E BUSCA -->
       <div class="barra-filtros-catalogo">
         <div class="grupo-campo">
           <label for="campo-busca-jogo">Buscar título:</label>
           <input type="text" id="campo-busca-jogo" placeholder="Ex: Half-Life, Counter-Strike...">
         </div>
-
         <div class="grupo-campo">
           <label for="filtro-categoria-jogo">Categoria:</label>
           <select id="filtro-categoria-jogo">
@@ -77,26 +64,16 @@
         </div>
       </div>
     </section>
-
-    <!-- CONTAINER ONDE OS OBJETOS DA CLASSE JOGO SERÃO RENDERIZADOS PELO JS -->
     <section id="grade-catalogo-jogos" class="grade-catalogo-jogos" aria-label="Lista de Jogos Disponíveis">
-      <!-- Preenchido dinamicamente via js/script.js -->
     </section>
   </main>
-
-  <!-- RODAPÉ GLOBAL CONSISTENTE -->
   <footer class="rodape-principal">
     <div class="container-largura flex-entre-centro rodape-conteudo">
       <div class="rodape-esquerda">
-        <!-- INSERIR IMAGEM AQUI -->
-        <div class="espaco-imagem espaco-logo-valve">
-          [ ESPAÇO PARA IMAGEM: Logo VALVE Rodapé - 90x26px ]
-        </div>
         <p class="texto-copyright">
-          &copy; 2026 Valve Corporation. Todos os direitos reservados. Steam e o logotipo Steam são marcas registradas.
+          &copy; 2026 TEKNO GAMES. Todos os direitos reservados.
         </p>
       </div>
-
       <div class="rodape-direita">
         <nav class="links-rodape" aria-label="Links do Rodapé">
           <a href="index.html">Início</a>
@@ -104,23 +81,10 @@
           <a href="jogo.html">Jogo em Destaque</a>
           <a href="carrinho.html">Carrinho</a>
         </nav>
-        <div class="selos-pagamento">
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 1 - 48x30px ]
-          </div>
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 2 - 48x30px ]
-          </div>
-        </div>
       </div>
     </div>
   </footer>
-
-  <!-- NOTIFICAÇÃO VISUAL AO ADICIONAR ITEM -->
   <div id="toast-notificacao" class="toast-notificacao" role="status" aria-live="polite"></div>
-
   <script src="js/script.js"></script>
 </body>
 </html>
